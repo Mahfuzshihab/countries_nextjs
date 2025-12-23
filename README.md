@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌍 Countries Explorer App
 
-## Getting Started
+A modern **Next.js application** that allows users to explore countries, check real-time weather data, and save their favourite countries after logging in.  
+Authentication and data storage are handled using **Supabase**, with **Google OAuth** support for seamless login.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- 🔐 **Authentication**
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+  - Login & Logout using **Supabase Auth**
+  - Google OAuth integration (Google Client Secrets)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 🌐 **Countries Data**
 
-## Learn More
+  - Browse and explore country information
+  - Clean and responsive UI built with **React & Next.js**
 
-To learn more about Next.js, take a look at the following resources:
+- ☁️ **Weather Information**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+  - Real-time weather data using a **Weather API**
+  - Displays current weather for selected countries
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- ⭐ **Favourites**
+  - Save favourite countries after logging in
+  - User-specific favourites stored securely in **Supabase Database**
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Frontend
+
+- **Next.js**
+- **React**
+- **MUI**
+
+### Backend & Services
+
+- **Supabase**
+  - Authentication (Google OAuth)
+  - Database for user favourites
+- **Weather API** (for real-time weather data)
+
+---
+
+## 🔑 Authentication Flow
+
+1. User logs in using **Google**
+2. Supabase handles OAuth and session management
+3. Authenticated users can:
+   - Save favourite countries
+   - View their saved favourites
+4. Users can securely log out at any time
+
+---
+
+## 🗄️ Database
+
+- **Supabase PostgreSQL**
+- Stores:
+  - User authentication data
+  - Favourite countries linked to user accounts
+
+---
+
+## 🚀 Purpose
+
+This project demonstrates:
+
+- Full-stack integration with **Next.js and Supabase**
+- Secure authentication using **Google OAuth**
+- API integration for real-time data
+- User-specific data handling and persistence
+
+---
+
+## 📌 Notes
+
+- Google Client Secrets are securely handled via environment variables
+- Supabase provides scalable and secure backend services
+- Built as a learning & portfolio project
+
+---
+
+## 👨‍💻 Author
+
+**Mahfuz Shihab**
